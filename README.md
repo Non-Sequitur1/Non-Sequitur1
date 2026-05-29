@@ -37,11 +37,14 @@
 
 ## 我是谁？about me
 - 🇨🇳🇭🇰 南京 ↔ 香港 i'm from china (nanjing), hongkong
-- 🏫 帝国理工联数计专业 2029届 / imperial jmc class of 2029
+- 🏫 帝国理工联数计专业 2029届 (现大一生) / imperial jmc class of 2029 (current y1)
 - 📖 想找科技、量化交易等相关岗位实习 / looking for internships in tech, quant and similar
 
 ## 我的项目 / my projects
-- 暂时空空如也 / it's kinda empty ngl
+- 暂时空空如也 （新号，别搞） / it's kinda empty ngl
+
+## 我的联系方式 / contact me
+> 还没有呢 / haven't added it yet lol
 
 ## 我的 github 贡献 / my github contributions
 
